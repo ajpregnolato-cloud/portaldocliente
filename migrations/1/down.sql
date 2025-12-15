@@ -1,0 +1,20 @@
+
+DROP INDEX idx_tickets_status;
+DROP INDEX idx_tickets_company;
+DROP INDEX idx_timeline_collection;
+DROP INDEX idx_cdfs_company;
+DROP INDEX idx_mtrs_company;
+DROP INDEX idx_invoices_company;
+DROP INDEX idx_collections_status;
+DROP INDEX idx_collections_company;
+DROP INDEX idx_users_company;
+DROP INDEX idx_users_email;
+DROP TABLE support_tickets;
+DROP TABLE documents;
+DROP TABLE waste_timeline;
+DROP TABLE cdfs;
+DROP TABLE mtrs;
+DROP TABLE invoices;
+DROP TABLE collections;
+DROP TABLE companies;
+DROP TABLE users;
